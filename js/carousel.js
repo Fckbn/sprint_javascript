@@ -15,13 +15,10 @@ class Carousel {
                 Carousel._size = arr.length;
                 Carousel._arr = arr; 
                 
-                // Cria a estrutura visual das setas
                 Carousel._setupLayout();
                 
-                // Carrega a primeira imagem imediatamente
                 Carousel._render(); 
                 
-                // Inicia o contador de 5 segundos
                 Carousel._resetInterval();
             }
         } else {

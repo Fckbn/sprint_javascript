@@ -1,0 +1,149 @@
+
+ul.modelcars {
+    display: block;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+ul.modelcars li {
+    display: inline-block;
+    text-align: left;
+    width: 300px;
+    vertical-align: top;
+}
+
+img.photocar {
+    display: block;
+    width: 250px;
+}
+
+.checkbox {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #1b357e;
+}
+
+.infocar div {
+    display: inline-block;
+}
+
+.info {
+    width: 200px;
+    vertical-align: top;
+}
+
+.textmodel {
+    display: block;
+    text-align: left;
+    font-size: 14px;
+    color: #1351d8;
+    
+}
+.textprice {
+    display: block;
+    text-align: left;
+    font-size: 10px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 2vh;
+    margin-bottom: 10px;
+  }
+  
+  th, td {
+    text-align: left;
+    padding: 8px;
+  }
+
+  td:nth-child(1) {  
+    font-weight: 700;
+    width: 40%;
+  }
+
+  tr:nth-child(even) {background-color: #f2f2f2;}
+
+#compare-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 900;
+}
+
+#compare {
+    position: fixed;
+    display: none;
+    z-index: 1000;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: min(90vw, 1000px);
+    max-height: 90vh;
+    overflow: auto;
+    background: #fff;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.45);
+}
+
+.modal-box {
+    padding: 6px 0 18px 0;
+}
+
+.modal-header-images {
+    display: flex;
+    gap: 18px;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.modal-header-images .col-img img {
+    width: 240px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+.compare-img {
+    width: 120px;
+    height: auto;
+    object-fit: contain;
+}
+
+.btn-fechar {
+    display: inline-block;
+    background: #1351d8;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.modal-box table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.modal-box th, .modal-box td {
+    padding: 10px 12px;
+    text-align: left;
+}
+
+.modal-box tr:nth-child(even) td {
+    background: #f6f6f6;
+}
+
+.modal-box .col-img { width: 50%; }
+
+
+@media (max-width: 720px) {
+    .modal-header-images .col-img img {
+        width: 140px;
+    }
+    #compare { width: 95vw; padding: 12px; }
+}
